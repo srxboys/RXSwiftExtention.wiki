@@ -6,7 +6,7 @@
 - Xcode
 
 > 编程时
-- [ 需要 CocoaPods ](CocoaPods安装及使用)
+- 需要 CocoaPods
 - [  * 注意 *  ](注意) 
 
 > 自己的贡献
